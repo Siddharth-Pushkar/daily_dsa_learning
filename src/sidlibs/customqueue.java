@@ -1,13 +1,22 @@
 package sidlibs;
 
 
-public class customQueue {
+public class customqueue {
 
     public int[] arr;
-    public int top;
+    public int end;
 
-    public customQueue(int capacity) {
+    public customqueue(int capacity) {
         arr = new int[capacity];
-        top = 0;
+        end = 0;
     }
+
+    public boolean isEmptyQ() {
+        return end == 0;
+    }
+
+    public boolean isFullQ() {
+        return end == arr.length;
+    }
+
 }
