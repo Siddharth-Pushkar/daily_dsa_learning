@@ -44,6 +44,17 @@ public class customqueue {
         return arr[0];
     }
 
+    public void display() {
+        if (isEmptyQ()){
+            System.out.println("Queue is empty");
+            return;
+        }
+        for (int i = 0; i < end; i++) {
+            System.out.print(arr[i] + " ");
+        }
+        System.out.println("End");
+    }
+
     public boolean isEmptyQ() {
         return end == 0;
     }
