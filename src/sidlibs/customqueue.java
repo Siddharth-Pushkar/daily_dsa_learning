@@ -11,6 +11,14 @@ public class customqueue {
         end = 0;
     }
 
+    public void insert(int x) {
+        if (isFullQ()) {
+            System.out.println("Queue Overflow: "+ x +" could not be added");
+            return;
+        }
+        arr[end++] = x;
+    }
+
     public boolean isEmptyQ() {
         return end == 0;
     }
