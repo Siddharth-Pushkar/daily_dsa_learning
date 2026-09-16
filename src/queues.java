@@ -1,6 +1,7 @@
 import java.util.LinkedList;
 import java.util.Queue;
 import java.util.Deque;
+import sidlibs.customqueue;
 
 
 public class queues {
@@ -27,10 +28,35 @@ public class queues {
 ////      That means first element that will be processed is 7 and in the last is 2. LILO
 
 
-        Deque<Integer> deque = new LinkedList<>();
-        // This is the declaration of Deque aka Deck.
-        deque.addFirst(1);
-        deque.addFirst(2);
+//        Deque<Integer> deque = new LinkedList<>();
+//        // This is the declaration of Deque aka Deck.
+//        deque.addFirst(1);
+//        deque.addFirst(2);
+
+
+//        Alright, now that the custom queue has been created
+//        We can test it here now
+
+        customqueue que = new customqueue(5);
+
+        que.insert(7);
+        que.insert(2);
+        que.insert(9);
+        que.insert(8);
+        que.insert(4);
+
+        System.out.println(que.front());
+        que.display();
+        que.remove();
+        que.remove();
+        que.remove();
+
+        que.insert(1);
+        System.out.println(que.isEmptyQ());
+        System.out.println(que.front());
+        que.display();
+
+
 
     }
 }
