@@ -19,6 +19,31 @@ public class customqueue {
         arr[end++] = x;
     }
 
+    public int remove() {
+        if (isEmptyQ()){
+            System.out.println("Queue Underflow: remove could net be performed");
+            return -1;
+        }
+
+        // Pick up the first element on the front of the queue
+        int removed = arr[0];
+
+        // Shifting all the elements by one
+        for (int i = 1; i < end; i++) {
+            arr[i-1] = arr[i];
+        }
+        end--;
+        return removed;
+    }
+
+    public int front() {
+        if (isEmptyQ()){
+            System.out.println("Queue is empty");
+            return -1;
+        }
+        return arr[0];
+    }
+
     public boolean isEmptyQ() {
         return end == 0;
     }
