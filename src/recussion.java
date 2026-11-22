@@ -19,16 +19,25 @@ public class recussion {
 //        System.out.println(n);
 //    }
 
-    static void recussion(int n){
+//    static void recursion(int n){
+//        if (n > 10){
+//            return;
+//        }
+//        System.out.println(n + " ");
+//        recursion(n+1);
+//    }
 
-        if (n > 10){
-            return;
+    static int fibo(int n){
+        if (n < 2){
+            return n;
         }
-        System.out.println(n + " ");
-        recussion(n+1);
+        return fibo(n - 1) + fibo(n - 2);
     }
 
+
     public static void main(String[] args) {
-        recussion(1);
+
+        System.out.println( fibo(7));
+
     }
 }
