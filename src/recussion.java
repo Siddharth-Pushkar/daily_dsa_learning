@@ -28,14 +28,13 @@ public class recussion {
 //    }
 
     static int fibo(int n){
-        if (n < 2){
+        if (n < 2){      // Checking to see if the number has reached the end.
             return n;
         }
-        return fibo(n - 1) + fibo(n - 2);
+        return fibo(n - 1) + fibo(n - 2);    // Here can are calling the function again as well as doing the iteration.
     }
     
     public static void main(String[] args) {
-
         System.out.println( fibo(7));
 
     }
